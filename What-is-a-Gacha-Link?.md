@@ -44,7 +44,7 @@ Code is open source and was pull from many sources.
 
 1. Back to Stream App > Stop Sniffing
 
-1. Click Sniff History > Choose a request that ends by .json (to Idenitfy, find a Link that go by `gs.hoyoverse.com`, `webstatic.mihoyo.com`, `public-operation-[game]-sg.hoyoverse.com`, `public-operation-[game].mihoyo.com`)
+1. Click Sniff History > Choose a request that ends by .json
 
 1. Return to the app you wish to import your history, paste the link and import it.
 
@@ -57,3 +57,5 @@ Alternatively, you can follow the video instruction [here](https://www.youtube.c
 ## Notes
 
 Anything start with `mihoyo.com` are Gacha Logs for China and BiliBili Server, anything start with `hoyoverse.com` are Gacha Logs for Global Server
+
+To idenitfy Gacha Link, find a Link that go by `gs.hoyoverse.com`, `webstatic.mihoyo.com`, `public-operation-[game]-sg.hoyoverse.com`, `public-operation-[game].mihoyo.com`

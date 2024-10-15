@@ -24,9 +24,7 @@ Code is open source and was pull from many sources.
 
 ## iOS
 
-Video Tutorial: 
-
-<iframe width="560" height="315" src="https://www.youtube.com/watch?v=WfBpraUq41c" frameborder="0" allowfullscreen></iframe>
+[Video Tutorial](https://www.youtube.com/watch?v=WfBpraUq41c)
 
 1. Download Stream on App Store [here](https://apps.apple.com/app/stream/id1312141691)
 
@@ -52,9 +50,7 @@ Video Tutorial:
 
 ## Android
 
-Android Method always changing, please head to the support server of the Gacha Tracker for help importing Gacha Links. Alternatively, you can follow the video instruction below
-
-<iframe width="560" height="315" src="https://www.youtube.com/watch?v=CeQQoFKLwPY" frameborder="0" allowfullscreen></iframe>
+Android Method always changing, please head to the support server of the Gacha Tracker for help importing Gacha Links. Alternatively, you can follow the video instruction [here](https://www.youtube.com/watch?v=CeQQoFKLwPY)
 
 ## Notes
 

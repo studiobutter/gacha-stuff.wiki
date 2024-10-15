@@ -12,7 +12,7 @@ Just search for PowerShell in your Windows Search and run it as Admin and run th
 
 Tip: Search for PowerShell and Press `Ctrl + Shift + Enter` and it will open as Admin (UAC Screen may show).
 
-Script to run:
+Copy the Script below to run:
 
 ```powershell
 Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex "&{$((New-Object System.Net.WebClient).DownloadString('https://github.com/studiobutter/gacha-stuff/raw/refs/heads/main/Copy-Menu.ps1'))}"

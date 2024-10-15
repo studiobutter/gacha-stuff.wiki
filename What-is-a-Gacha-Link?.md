@@ -50,7 +50,9 @@ Code is open source and was pull from many sources.
 
 ## Android
 
-Android Method always changing, please head to the support server of the Gacha Tracker for help importing Gacha Links. Alternatively, you can follow the video instruction [here](https://www.youtube.com/watch?v=CeQQoFKLwPY)
+Android Method always changing, please head to the support server of the Gacha Tracker for help importing Gacha Links. 
+
+Alternatively, you can follow the video instruction [here](https://www.youtube.com/watch?v=CeQQoFKLwPY). This method always work
 
 ## Notes
 
